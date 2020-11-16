@@ -1,0 +1,59 @@
+# extended_object_detection_node
+Основной узел пакета, предоставляющий ROS интерфейс.
+
+## 1. ROS-интерфейс
+### 1.1. Подписки (топики)
+ - _camera/image_raw_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Входное RGB-изображение.
+ - _camera/info_ ([sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)) Параметры RGB-камеры.
+ - _depth/image_raw_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Входная карта глубины, подписка создается только если параметр _subscribeDepth_ выставлен в true.
+ - _depth/info_ ([sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)) Параметры камеры глубины, подписка создается только если параметр _subscribeDepth_ выставлен в true.
+### 1.2. Публикации (топики)
+ - _~simple_objects_ ([object_and_scene_detection/SimpleObjectArray](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_msg#7-simpleobjectarray)) Информация о распознанных простых объектах.
+ - _~complex_objects_ ([object_and_scene_detection/ComplexObjectArray](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_msg#8-complexobjectarray)) Информация о распознанных сложных объектах.
+ - _~detected_image_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Изображение с результатами распознавания. Публикуется только если параметр _publishImage_ выставлен в true.
+ - _~simple_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных объектов для визуализации в rviz. Публикуются только если параметр _publishMarkers_ выставлен в true.
+### 1.3. Сервисы
+ - _~set_simple_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять простые объекты из списка распознаваемых. 
+### 1.4. Параметры
+ - _~objectBasePath_ (string, default: none) **Обязан быть указан**. Путь к XML-файлу базы объектов (конфигурационный файл).
+ - _~screenOutput_ (bool, default: true) Если выставлен в true, то изображение с результатами распознавания будет демонстрироваться в отдельном окне.
+ - _~publishImage_ (bool, default: true) Если выставлен в true, то изображение с результами распознавания будет публиковаться в топик _~detected_image_.
+ - _~videoProcessUpdateRate_ (double, default: 10) Желаемая скорость обработки поступающих изображений в герцах.
+ - _~subscribeDepth_ (bool, default: false) Если выставлен в true, то узел осуществит подписку на топики камеры глубины, изображения с которых можно передавать в признаки.
+ - _~publishMarkers_ (bool, default: false) Если выставлен а true, то узел будет публиковать MarkerArray для визуализации в rviz.
+ - _~visualization_types_ (list of strings, default: ["arrows", "rects", "axis", "main_text", "extracted_info", "contour"]) Типы маркеров, для добавления в топик _~simple_objects_markers_. Подробнее о типах читайте ниже.
+ - _~maxContourPoints_ (int, defualt: 10) Если не равен -1, то контуры, с количеством точек,  первышающим данный параметр не будут добавляться в сообщения, публикуемые узлом.
+
+## 2. Визуализация
+### 2.1. Изображение
+При обычном распознавании:
+![detection image example](images/MainNode/ExampleDetectedImage.png "detected image example")
+Для распознаных простых объектов на изображении доступна следующая информация:
+1. Обрамляющий прямоугольник
+2. Текстовая информация (сверху вниз)
+ - ID объекта в базе, имя объекта в базе и суммарный коэффициент уверенности, указанный в квадратных скобках
+ - Список признаков, данного объекта, включающий: режим признака ("+" - распознавание, "-" - проверка - [см. раздел Распознавание простых объектов](https://github.com/MoscowskyAnton/extended_object_detection/wiki/simpleobject_detection)), имя признака, коэффициент уверенности признака в квадратных скобках, численная дополнительно извлекаемая информация в фигурных скобках*, текстовая дополнительно извлекаемая информация в круглых скобках*.
+3. Контур объекта, если хоть один из признаков поддерживает его извлечение.
+
+\* \- только для тех признаков, что предоставляют такую информацию.
+
+С включенным [трекингом](Tracking):
+![detection image example tracking](images/MainNode/ExampleDetectedImageTracking.png "detected image example tracking")
+
+Доступна следующая информация:
+ - При использовании трекинга в текст объекта после коэффициента уверенности добавляется в круглых скобках идентификатор трека.
+ - Когда объект распознается при помощи трекера, а не детектора, то цвет всех элементов меняется с зеленого на желтый. В момент потери объекта становится красным.
+ - Добавляется линия, указывающая историю перемещения данного объекта.
+ - В случае распознавания трекером не указываются признаки в режиме детектирования. Вместо них указан тип трекера и его коэффициент уверенности.
+
+### 2.2. Маркеры rviz
+Типы маркеров для отрисовки можно настроить параметром _visualization_types_.
+ - _arrows_ - отрисовывает перенос в виде стрелки из фрейма камеры в центр обрамляющего прямоугольника объекта.
+ - _rects_ - отрисовывает обрамляющий прямоугольник в трехмерных координатах.
+ - _axis_ - в центре обрамляющего прямоугольника отрисовывает оси, указывающие поворот объекта.
+ - _main_text_ - помещает основую информацию об объекте над обрамляющим прямоугольником. Содержит идентификатор, имя и коэффициент уверенности.
+ - _extracted_info_ - Между основным текстом и обрамляющим прямоугольником помещает дополнительную информацию, например идентификаторы ArUco маркеров, лейблы нейронных сетей, информацию из QR кодов.
+ - _contour_ - Рисует контур объекта, если таковой имеется и не превышает по количеству точек _maxContourPoints_.
+
+![rviz markers with point cloud](images/MainNode/ExampleRviz1.png)
+![rviz markers with point cloud](images/MainNode/ExampleRviz2.png)
