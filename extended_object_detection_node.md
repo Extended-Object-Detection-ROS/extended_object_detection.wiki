@@ -21,8 +21,9 @@
  - _~videoProcessUpdateRate_ (double, default: 10) Желаемая скорость обработки поступающих изображений в герцах.
  - _~subscribeDepth_ (bool, default: false) Если выставлен в true, то узел осуществит подписку на топики камеры глубины, изображения с которых можно передавать в признаки.
  - _~publishMarkers_ (bool, default: false) Если выставлен а true, то узел будет публиковать MarkerArray для визуализации в rviz.
- - _~visualization_types_ (list of strings, default: ["arrows", "rects", "axis", "main_text", "extracted_info", "contour"]) Типы маркеров, для добавления в топик _~simple_objects_markers_. Подробнее о типах читайте ниже.
+ - _~visualizationTypes_ (list of strings, default: ["arrows", "rects", "axis", "main_text", "extracted_info", "contour"]) Типы маркеров, для добавления в топик _~simple_objects_markers_. Подробнее о типах читайте ниже.
  - _~maxContourPoints_ (int, defualt: 10) Если не равен -1, то контуры, с количеством точек,  первышающим данный параметр не будут добавляться в сообщения, публикуемые узлом.
+ - _~selectedOnStart_ (list of ints, default: empty) Если не пуст, то только объекты с указанными идентификаторы будут распознаваться. Этот список можно менять с помощью сервиса _~set_simple_objects_.
 
 ## 2. Визуализация
 ### 2.1. Изображение
