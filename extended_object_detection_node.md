@@ -14,6 +14,7 @@
  - _~simple_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных объектов для визуализации в rviz. Публикуются только если параметр _publishMarkers_ выставлен в true.
 ### 1.3. Сервисы
  - _~set_simple_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять простые объекты из списка распознаваемых. 
+ - _~set_complex_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять сложные объекты из списка распознаваемых. 
 ### 1.4. Параметры
  - _~objectBasePath_ (string, default: none) **Обязан быть указан**. Путь к XML-файлу базы объектов (конфигурационный файл).
  - _~screenOutput_ (bool, default: true) Если выставлен в true, то изображение с результатами распознавания будет демонстрироваться в отдельном окне.
@@ -23,7 +24,8 @@
  - _~publishMarkers_ (bool, default: false) Если выставлен а true, то узел будет публиковать MarkerArray для визуализации в rviz.
  - _~visualizationTypes_ (list of strings, default: ["arrows", "rects", "axis", "main_text", "extracted_info", "contour"]) Типы маркеров, для добавления в топик _~simple_objects_markers_. Подробнее о типах читайте ниже.
  - _~maxContourPoints_ (int, defualt: 10) Если не равен -1, то контуры, с количеством точек,  первышающим данный параметр не будут добавляться в сообщения, публикуемые узлом.
- - _~selectedOnStart_ (list of ints, default: empty) Если не пуст, то только объекты с указанными идентификаторы будут распознаваться. Этот список можно менять с помощью сервиса _~set_simple_objects_.
+ - _~selectedOnStartSimple_ (list of ints, default: empty) Если пуст, то все простые объекты, указанные в базе, будут распознаваться. Если первый элемент -1, то ни один не будет распознаваться, иначе только простые объекты с указанными идентификаторами будут распознаваться. 
+ - _~selectedOnStartComplex_ (list of ints, default: empty) Если пуст, то все сложные объекты, указанные в базе, будут распознаваться. Если первый элемент -1, то ни один не будет распознаваться, иначе только сложные объекты с указанными идентификаторами будут распознаваться. 
 
 ## 2. Визуализация
 ### 2.1. Изображение
