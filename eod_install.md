@@ -5,7 +5,7 @@
 1. Клонируйте данный репозиторий в свое рабочее окружение
 ```bash
 cd ~catkin_ws/src # путь к вашему рабочему окружению
-git clone https://github.com/MoscowskyAnton/extended_object_detection.git
+git clone https://github.com/Extended-Object-Detection-ROS/extended_object_detection.git
 ```
 
 2. Выполните сборку проекта
