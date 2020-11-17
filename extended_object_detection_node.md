@@ -8,8 +8,8 @@
  - _depth/image_raw_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Входная карта глубины, подписка создается только если параметр _subscribeDepth_ выставлен в true.
  - _depth/info_ ([sensor_msgs/CameraInfo](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CameraInfo.html)) Параметры камеры глубины, подписка создается только если параметр _subscribeDepth_ выставлен в true.
 ### 1.2. Публикации (топики)
- - _~simple_objects_ ([object_and_scene_detection/SimpleObjectArray](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_msg#7-simpleobjectarray)) Информация о распознанных простых объектах.
- - _~complex_objects_ ([object_and_scene_detection/ComplexObjectArray](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_msg#8-complexobjectarray)) Информация о распознанных сложных объектах.
+ - _~simple_objects_ ([object_and_scene_detection/SimpleObjectArray](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_msg#7-simpleobjectarray)) Информация о распознанных простых объектах.
+ - _~complex_objects_ ([object_and_scene_detection/ComplexObjectArray](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_msg#8-complexobjectarray)) Информация о распознанных сложных объектах.
  - _~detected_image_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Изображение с результатами распознавания. Публикуется только если параметр _publishImage_ выставлен в true.
  - _~simple_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных объектов для визуализации в rviz. Публикуются только если параметр _publishMarkers_ выставлен в true.
 ### 1.3. Сервисы
@@ -35,7 +35,7 @@
 1. Обрамляющий прямоугольник
 2. Текстовая информация (сверху вниз)
  - ID объекта в базе, имя объекта в базе и суммарный коэффициент уверенности, указанный в квадратных скобках
- - Список признаков, данного объекта, включающий: режим признака ("+" - распознавание, "-" - проверка - [см. раздел Распознавание простых объектов](https://github.com/MoscowskyAnton/extended_object_detection/wiki/simpleobject_detection)), имя признака, коэффициент уверенности признака в квадратных скобках, численная дополнительно извлекаемая информация в фигурных скобках*, текстовая дополнительно извлекаемая информация в круглых скобках*.
+ - Список признаков, данного объекта, включающий: режим признака ("+" - распознавание, "-" - проверка - [см. раздел Распознавание простых объектов](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/simpleobject_detection)), имя признака, коэффициент уверенности признака в квадратных скобках, численная дополнительно извлекаемая информация в фигурных скобках*, текстовая дополнительно извлекаемая информация в круглых скобках*.
 3. Контур объекта, если хоть один из признаков поддерживает его извлечение.
 
 \* \- только для тех признаков, что предоставляют такую информацию.
