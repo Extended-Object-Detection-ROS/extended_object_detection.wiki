@@ -4,7 +4,7 @@
 ## 1. Установка тестов
 Клонируйте репозиторий с тестами в свое рабочее окружение ROS.
 ```bash
-cd ~catkin_ws/src
+cd ~/catkin_ws/src
 git clone https://github.com/Extended-Object-Detection-ROS/example_data
 source ~/catkin_ws/devel/setup.bash
 ```
