@@ -1,6 +1,6 @@
 # Сервисы
 ## 1. SetSimpleObjects
-__File:__ srv/SetSimpleObjects.src
+__File:__ srv/SetSimpleObjects.srv
 
 **Описание сервиса** 
 ```sh
