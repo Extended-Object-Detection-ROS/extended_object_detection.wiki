@@ -30,7 +30,7 @@
 ## 2. Визуализация
 ### 2.1. Изображение
 Распознавание простых объектов:
-![detection image example](images/MainNode/ExampleDetectedImage.png "detected image example")
+![detection simple objects](images/MainNode/ExampleDetectedImage.png "detection simple objects")
 Для распознаных простых объектов на изображении доступна следующая информация:
 1. Обрамляющий прямоугольник
 2. Текстовая информация (сверху вниз)
@@ -43,7 +43,7 @@
 \* \- только для тех признаков, что предоставляют такую информацию.
 
 Распознавание простых объектов с включенным [трекингом](Tracking):
-![detection image example tracking](images/MainNode/ExampleDetectedImageTracking.png "detected image example tracking")
+![detection simple objects tracking](images/MainNode/ExampleDetectedImageTracking.png "detection simple objects tracking")
 
 Доступна следующая информация:
  - При использовании трекинга в текст объекта после коэффициента уверенности добавляется в круглых скобках идентификатор трека.
@@ -52,6 +52,14 @@
  - В случае распознавания трекером не указываются признаки в режиме детектирования. Вместо них указан тип трекера и его коэффициент уверенности.
 
 При распознавании сложных объектов:
+![detection complex objects](images/MainNode/ExampleDetectedComplex.png "detection complex objects")
+
+Доступна следующая информация:
+1. Обрамляющий прямоугольник сложного объекта (может совпадать с одним из простых объектов)
+2. Основной текст сложного объекта, его ID и имя, помещенные над рамкой сложного объекта
+3. Для каждого простого объекта: 
+  - Его обрамляющий прямоугольник
+  - Внутреннее имя простого объекта в сложном (см. раздел [сложные объекты](complexobject_detection)) и собственное имя простого объекта
 
 ### 2.2. Маркеры rviz
 Типы маркеров для отрисовки можно настроить параметром _visualization_types_.
