@@ -27,3 +27,9 @@ Can't find attribute __ in base needed for Logic__ attribute!
 Warning: some simple_objects in base have same ID.
 ```
 У нескольких простых объектов совпадают ID, требуется вручную исправить это в конфигурационном файле.
+
+## 5.
+```
+Depth image is not provided for DepthAttribute!
+```
+В базе присутсвует объект с признаком [Depth](DepthAttribute), но [узел](extended_object_detection_node) запущен без подписки на камеру глубины.
