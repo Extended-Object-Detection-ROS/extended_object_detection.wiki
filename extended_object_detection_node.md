@@ -74,3 +74,9 @@
 
 ![rviz markers with point cloud](images/MainNode/ExampleRviz1.png)
 ![rviz markers with point cloud](images/MainNode/ExampleRviz2.png)
+
+Простые объекты также отрисовываются зеленым цветом, когда работает трекер то цвет меняется на желтый и красный соотвественно. Сложные объекты также рисуются цианом (cyan).
+
+![rviz markers with point cloud](images/MainNode/ExampleRviz3.png)
+
+При этом, для сложных объектов общая рамка рисуется более толстой линией. Для простых объектов, которые являются частью сложного, справедливы все настройки _visualization_types_. Для самого сложного объекта имеют смысл только _main_text_ и _rects_.
