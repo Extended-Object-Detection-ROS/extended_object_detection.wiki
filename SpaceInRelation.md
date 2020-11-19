@@ -53,3 +53,5 @@
 
 ```
 ![SpaceIn example](images/ExamplesRelations/SpaceIn.png "SpaceIn relation")
+
+Сложный объект сопоставляет лица и фигуры на изображении по принципу положения лица в кадре.
