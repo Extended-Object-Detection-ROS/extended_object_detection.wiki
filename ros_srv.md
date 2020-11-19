@@ -23,4 +23,4 @@ int64[] result
 Позволяет добавлять и удалять объекты в список распознавания узла [extended_object_detection_node](extended_object_detection_node).
 
 ### Видео-руководство по использованию сервиса
-![Service Example](images/MainNode/ServiceVideoPreview.png "Service video tutorial")
+[![Service Example](images/MainNode/ServiceVideoPreview.png "Service video tutorial")](https://youtu.be/u1FxJi0DY4U)
