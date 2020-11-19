@@ -6,13 +6,13 @@ No camera intrinsic are provided, or camera frame_id is not set.
 ```
 Не указан топик с [параметрами камеры](http://docs.ros.org/en/api/sensor_msgs/html/msg/CameraInfo.html). Или же в этом топике поле frame_id пустое. Иногда это сообщение может появляться из-за того, что топик с параметрами отстает по времени от основного топика камеры, например про проигрывании bag-файла. Такие одиночные появления данного сообщения можно игнорировать.
 
-## 
+##
 ```
 Missed desired detection rate of __, actually loop takes __.
 ```
 Предупреждающее сообщение о том, что запрошенный у системы период работы не выходит достигнуть, и распознавание происходит медленнее. Можно понизить параметр _videoProcessUpdateRate_ в [extended_object_detection_node](extended_object_detection_node) или уменьшить количество объектов для распознавания. 
 
-## 3.
+## 
 ```
 There are no attribute with name __! 
 ```
@@ -22,13 +22,13 @@ Can't find attribute __ in base needed for Logic__ attribute!
 ```
 Сообщает, что простой объект или другой признак не может найти в признак с указанным именем. В этом случае либо опечатка в имени, либо признак\объект ссылаются на признак, который игнорируется в данной версии (DNN в OpenCV 3.2 или QR_Zbar без установленной соответственной библиотеки). 
 
-## 4.
+## 
 ```
 Warning: some simple_objects in base have same ID.
 ```
 У нескольких простых объектов совпадают ID, требуется вручную исправить это в конфигурационном файле.
 
-## 5.
+## 
 ```
 Depth image is not provided for DepthAttribute!
 ```
