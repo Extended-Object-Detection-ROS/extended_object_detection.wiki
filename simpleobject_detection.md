@@ -11,7 +11,7 @@ _На изображении сверху приведен пример проц
 
 Когда объект был распознан, рассчитывается его финальный коэффициент уверенности по формуле: 
 
-![confidence coefficient](images/Detection/ConfedCoeff.png "confidence coefficient")
+![confidence coefficient](images/Detection/ConfedCoeff.png "confidence coefficient" width="100")
 
 В режиме мягкого распознавания некоторые из признаков могут быть пропущены. Однако это повлияет на финальный коэффициент уверенности распознавания данного объекта. 
 
