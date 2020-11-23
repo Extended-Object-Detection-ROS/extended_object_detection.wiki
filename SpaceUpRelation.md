@@ -52,4 +52,4 @@
 </ComplexObjectBase>
 
 ```
-!["space up example](images/RelationsExamples/SpaceUp.png "SpceUp example")
+!["space up example](images/ExamplesRelations/SpaceUp.png "SpceUp example")
