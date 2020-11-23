@@ -36,14 +36,14 @@
 
 <RelationLib>    
 
-    <RelationShip Type="SpaceUp" Name="down"/>
+    <RelationShip Type="SpaceDown" Name="down"/>
     
 </RelationLib>
 
 
 <ComplexObjectBase>
         
-    <ComplexObject ID="5" Name="ArucoUp">
+    <ComplexObject ID="5" Name="ArucoDown">
         <SimpleObject Class="Aruco6" InnerName="A6"/>
         <SimpleObject Class="Aruco4" InnerName="A4"/>
         
