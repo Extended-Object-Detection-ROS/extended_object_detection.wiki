@@ -28,17 +28,17 @@ git checkout 4.2.0
 mkdir build
 cd build
 ```
-5. Конфигурируем пакет
-Следите за параметрами, OPENCV_EXTRA_MODULES_PATH должен содержать корректный путь до папки modules пакета opencv_contrib. Также возможно вы хотие собрать с поддержкой cuda, тогда выставите параметр WITH_CUDA в ON.
+5. Конфигурируем пакет.
+Следите за параметрами, OPENCV_EXTRA_MODULES_PATH должен содержать корректный путь до папки modules пакета opencv_contrib. Также возможно вы хотите собрать с поддержкой cuda, тогда выставите параметр WITH_CUDA в ON.
 ```bash
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON -D WITH_TBB=ON -D WITH_V4L=ON -D OPENCV_EXTRA_MODULES_PATH=~/Libs/opencv_contrib/modules -D OPENCV_ENABLE_NONFREE=ON -D WITH_CUDA=OFF -D BUILD_EXAMPLES=ON ..
 ```
-6. Если конфигурация прошла успешно, то собиарем.
+6. Если конфигурация прошла успешно, то собираем.
 Узнаем сколько доступно процессов
 ```bash
 nproc
 ```
-Собираем с указанием кол-ва доступных процессов.
+Собираем с указанием количества доступных процессов.
 ```bash
 make -j<NUM PROC> 
 ```
@@ -64,7 +64,7 @@ set(opencv_contrib ON)
 И выполнить сборку проекта. Если проект уже до этого собирался, то возможно понадобится удалить собранные файлы.
 Самый надежный, но в то же время варварский способ сделать это - удалить папки build и devel вашего воркспейса и пересобрать его целиком.
 
-Во время сборки можгут появиться ворнинги такого типа
+Во время сборки могут появиться ворнинги такого типа
 ```
 runtime library [libopencv_calib3d.so.4.2] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
       /usr/local/lib
