@@ -6,8 +6,6 @@
 Помимо распознавания простых объектов, пакет позволяет задавать их комбинации, детектируя сложный объект, который является набором простых объектов и отношений между ними. 
 Пакет предоставляет полноценный ROS интерфейс, позволяющий использовать его в задачах робототехники.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zAerSnBkyfY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 # Содержание
 
 ### 1. ROS-интерфейс
