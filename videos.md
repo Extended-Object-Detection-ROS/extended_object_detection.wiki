@@ -22,5 +22,11 @@
 Демонстрация работы [сервиса](ros_srv), позволяющего удалять\добавлять объекты в очередь распознавания.
 [![Service Example](images/MainNode/ServiceVideoPreview.png "Service video tutorial")](https://youtu.be/u1FxJi0DY4U)
 
-## 3.2. Утилита 
+## 3.2. [Утилита](hsv_color_params_collector) извлечение параметров [пороговой цветовой фильтрации](HSVcolor)
+[![hsv utility tutorial](images/Utilities/hsv_video_preview.png)](https://youtu.be/8nOWRzKym-A)
 
+## 3.3. [Утилита](hist_color_params_collector_contour) извлечение параметров [гистограммной цветовой фильтрации](HistColor) путем указания контура
+[![hsv utility tutorial](images/Utilities/hist_contour_video_preview.png)](https://youtu.be/8nOWRzKym-A)
+
+## 3.4. [Утилита](hist_color_params_collector_point) извлечение параметров [гистограммной цветовой фильтрации](HistColor) путем указания точки
+[![hsv utility tutorial](images/Utilities/hist_point_video_preview.png)](https://youtu.be/8nOWRzKym-A)
