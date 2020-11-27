@@ -13,8 +13,8 @@
  - _~detected_image_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Изображение с результатами распознавания. Публикуется только если параметр _publishImage_ выставлен в true.
  - _~simple_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных объектов для визуализации в rviz. Публикуются только если параметр _publishMarkers_ выставлен в true.
 ### 1.3. Сервисы
- - _~set_simple_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять простые объекты из списка распознаваемых. 
- - _~set_complex_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/MoscowskyAnton/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять сложные объекты из списка распознаваемых. 
+ - _~set_simple_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять простые объекты из списка распознаваемых. 
+ - _~set_complex_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять сложные объекты из списка распознаваемых. 
 ### 1.4. Параметры
  - _~objectBasePath_ (string, default: none) **Обязан быть указан**. Путь к XML-файлу базы объектов (конфигурационный файл).
  - _~screenOutput_ (bool, default: true) Если выставлен в true, то изображение с результатами распознавания будет демонстрироваться в отдельном окне.
