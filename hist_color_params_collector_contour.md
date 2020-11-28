@@ -23,4 +23,4 @@ roslaunch extended_object_detection hist_color_params_collector_contour.launch
 3. Перемещайте ползунок размера, чтобы отфильтровать фрактальные объекты.
 4. Нажмите ESC и скопируйте из консоли параметры объекта. 
 ### 3.2. Видео-руководство
-[![hsv utility tutorial](images/Utilities/hist_contour_video_preview.png)](https://youtu.be/8nOWRzKym-A)
+[![hsv utility tutorial](images/Utilities/hist_contour_video_preview.png)](https://youtu.be/zFlWisN7gGs)
