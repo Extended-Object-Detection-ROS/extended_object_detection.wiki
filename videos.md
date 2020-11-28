@@ -32,4 +32,4 @@
 [![hsv utility tutorial](images/Utilities/hist_contour_video_preview.png)](https://youtu.be/zFlWisN7gGs)
 
 ## 3.4. [Утилита](hist_color_params_collector_point) извлечение параметров [гистограммной цветовой фильтрации](HistColor) путем указания точки
-[![hsv utility tutorial](images/Utilities/hist_point_video_preview.png)](https://youtu.be/8nOWRzKym-A)
+[![hsv utility tutorial](images/Utilities/hist_point_video_preview.png)](https://youtu.be/ZlkAUwtbHOE)
