@@ -14,7 +14,7 @@
 ## 2. XML-описание
 ### 2.1. Основные параметры
 *  __Name__ (string, must be set) уникальное имя признака
-*  __Type__ (string, must be "Dimension") тип признака
+*  __Type__ (string, must be "Dist") тип признака
 *  __Weight__ (double, default: 1) вес признака
 *  __Probability__ (double, default: 0.75) допустимая точность детектирования, не используется
 *  __Contour__ (bool, default: true) Не используется для данного признака
