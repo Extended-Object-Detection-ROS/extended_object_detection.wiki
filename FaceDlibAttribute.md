@@ -33,7 +33,8 @@ _Если любой из параметров ниже начинается с 
 <?xml version="1.0" ?>
 
 <AttributeLib>
- 
+    <Attribute Name="HaarFace" Type="HaarCascade" Cascade="cascades/mallick_haarcascade_frontalface_default.xml"/>
+
     <Attribute Name="DlibFace" Type="FaceDlib" Probability="0.4" base_file_path="face_recognition/base_faces.db" base_dir_path="face_recognition/base_faces/" sp_path="face_recognition/shape_predictor_5_face_landmarks.dat" net_path="face_recognition/dlib_face_recognition_resnet_model_v1.dat"/>
     
 </AttributeLib>
@@ -54,3 +55,5 @@ _Если любой из параметров ниже начинается с 
 ```
 ![Face dlib example](images/ExamplesAttributes/FaceDlib.png "Face dlib example")
 
+## 3. Утилиты извлечения параметров
+ - [face_dlib_descriptors_extractor](Утилита извлечения векторов, кодирующих лица)
