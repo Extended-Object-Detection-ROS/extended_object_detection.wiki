@@ -56,7 +56,8 @@ _Если любой из параметров ниже начинается с 
 ![Face dlib example](images/ExamplesAttributes/FaceDlib1.png "Face dlib example")
 ![Face dlib example](images/ExamplesAttributes/FaceDlib2.png "Face dlib example")
 Как можно наблюдать признак добавляет распознанного лица. В случае когда с заданным порогом нет подходящего лица, то добавляется лейбл Unknown и вклад признака становится 0.
-В качестве опорного изображения использовалось следующее с именем Moscowsky.jpg.
+В качестве опорного изображения использовалось следующее с именем __Moscowsky.jpg__ которое было подано с лицами 8 других человек.
+
 <img src="images/ExamplesAttributes/FaceDlibMoscowsky.jpg" width="500">
 
 ## 3. Утилиты извлечения параметров
