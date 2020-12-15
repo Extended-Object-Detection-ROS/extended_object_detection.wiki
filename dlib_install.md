@@ -32,10 +32,12 @@ add_subdirectory(/home/anton/Lib/dlib dlib_build)
 
 __4. Пересоберите проект__
 ```bash
+cd catkin_ws
 catkin_make
 ```
 или
 ```bash
+cd catkin_ws
 catkin build extended_object_detection
 ```
 
