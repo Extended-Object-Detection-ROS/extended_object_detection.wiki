@@ -3,16 +3,19 @@
 
 # Установка
 __1. Выберете папку куда будет скачена библиотека__
+
 ```bash
 cd
 mkdir Lib
 cd Lib
 ```
 __2. Скачайте библиотеку с github__
+
 ```bash
 git clone https://github.com/davisking/dlib
 ```
-__3. Укажите пакету, чтобы используется dlib
+__3. Укажите пакету, чтобы используется dlib__
+
 В файле CMakeLists.txt замените строчку 
 ```cmake
 set(DLib OFF)
@@ -26,6 +29,7 @@ set(DLib ON)
 add_subdirectory(/home/anton/Lib/dlib dlib_build)
 ```
 Проверьте корректность пути. Он должен совпадать с путем в который был выбран в пункте 1.
+
 __4. Пересоберите проект__
 ```bash
 catkin_make
