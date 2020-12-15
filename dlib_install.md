@@ -16,7 +16,7 @@ git clone https://github.com/davisking/dlib
 ```
 __3. Укажите пакету, чтобы используется dlib__
 
-В файле CMakeLists.txt замените строчку 
+В файле CMakeLists.txt пакета extended_object_detection замените строчку 
 ```cmake
 set(DLib OFF)
 ```
