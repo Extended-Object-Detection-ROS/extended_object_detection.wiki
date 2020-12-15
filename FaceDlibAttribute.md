@@ -56,4 +56,4 @@ _Если любой из параметров ниже начинается с 
 ![Face dlib example](images/ExamplesAttributes/FaceDlib.png "Face dlib example")
 
 ## 3. Утилиты извлечения параметров
- - [face_dlib_descriptors_extractor](утилита извлечения векторов, кодирующих лица)
+ - [Утилита извлечения векторов, кодирующих лица](face_dlib_descriptors_extractor)
