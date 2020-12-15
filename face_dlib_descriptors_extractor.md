@@ -2,7 +2,7 @@
 
 Формат запуска:
 ```bash
-rosrun extended_object_detection path_to_face_dir path_to_output_file path_to_shape_predictor path_to_recognition_model
+rosrun extended_object_detection face_dlib_descriptors_extractor path_to_face_dir path_to_output_file path_to_shape_predictor path_to_recognition_model
 ```
 Для запуска не треуется запущенного _ros master_.
 
