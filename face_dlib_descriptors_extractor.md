@@ -15,10 +15,14 @@ rosrun extended_object_detection face_dlib_descriptors_extractor path_to_face_di
 ```
 [Face_dlib] calculating face descriptors for Moscowsky.jpg...
 ```
-Если на изображении не было распознано лица или их больше одного то будет выведено сообщение 
+Если на изображении не было распознано лица то будет выведено сообщение 
 ```
-[Face_dlib] file Moscowsky.jpg has no or more than one faces!
+[Face_dlib] file Moscowsky.jpg has no faces!
 ```
-И данный файл не будет добавлен в базу.
+Если лиц больше одного то
+```
+[Face_dlib] file Moscowsky.jpg has mote than one faces!
+```
+В обоих случаях данный лейбл не будет добавлен в базу.
 
 
