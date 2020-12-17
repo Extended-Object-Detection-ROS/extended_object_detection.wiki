@@ -21,7 +21,7 @@ rosrun extended_object_detection face_dlib_descriptors_extractor path_to_face_di
 ```
 Если лиц больше одного то
 ```
-[Face_dlib] file Moscowsky.jpg has mote than one faces!
+[Face_dlib] file Moscowsky.jpg has more than one faces!
 ```
 В обоих случаях данный лейбл не будет добавлен в базу.
 
