@@ -12,7 +12,7 @@ rosrun extended_object_detection face_dlib_descriptors_extractor path_to_face_di
  - __path_to_recognition_model__ путь к обученной модели распознавания лиц, можно скачать с сайта dlib [http://dlib.net/files/dlib_face_recognition_resnet_model_v1.dat.bz2](http://dlib.net/files/dlib_face_recognition_resnet_model_v1.dat.bz2) и разархивировать в нужную папку.
 
 Утилита пишет в консоль информацию о каждом файле в указанной директории. Если на изображении лицо распознанно корректно то будет выведено сообщение
-```bash
+```
 [Face_dlib] calculating face descriptors for Moscowsky.jpg...
 ```
 Если на изображении не было распознано лица или их больше одного то будет выведено сообщение 
