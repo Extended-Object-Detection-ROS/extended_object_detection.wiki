@@ -29,7 +29,7 @@ mkdir build
 cd build
 ```
 5. Конфигурируем пакет.
-Следите за параметрами, OPENCV_EXTRA_MODULES_PATH должен содержать корректный путь до папки modules пакета opencv_contrib.
+Следите за параметрами, OPENCV_EXTRA_MODULES_PATH должен содержать корректный путь до папки modules пакета opencv_contrib. [Сборка с поддержкой CUDA (в разработке)](cuda_opencv).
 ```bash
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON -D WITH_TBB=ON -D WITH_V4L=ON -D OPENCV_EXTRA_MODULES_PATH=~/Libs/opencv_contrib/modules -D OPENCV_ENABLE_NONFREE=ON -D WITH_CUDA=OFF -D BUILD_EXAMPLES=ON ..
 ```
