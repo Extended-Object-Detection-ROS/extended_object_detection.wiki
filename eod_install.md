@@ -9,7 +9,7 @@ dpkg -l | grep libopencv
 ```sh
 pkg-config --modversion opencv
 ```
-| Версия OpenCV | Дистрибутив ROS | Неподдерживаемые модули EOD |
+| Версия OpenCV | Поставляется вместе с ROS | Неподдерживаемые модули EOD |
 | ------ | ------ | ------ |
 | 4.4.0 | - | [Feature](FeatureDetector) |
 | 4.2.0 | Noetic | - |
