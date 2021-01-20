@@ -13,8 +13,9 @@ pkg-config --modversion opencv
 | ------ | ------ | ------ |
 | 4.4.0 | - | [Feature](FeatureDetector) |
 | 4.2.0 | Noetic | - |
+| 3.3.1 | Kinetic | [Tracking](Tracking), [Dnn](DnnAttribute) |
 | 3.2.0 | Melodic | [Tracking](Tracking), [Dnn](DnnAttribute) |
-| 2.4.9 | Kinetic | [Tracking](Tracking), [Dnn](DnnAttribute) |
+
 
 ## Установка
 
