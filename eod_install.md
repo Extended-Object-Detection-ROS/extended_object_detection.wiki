@@ -27,6 +27,7 @@ git clone https://github.com/Extended-Object-Detection-ROS/extended_object_detec
 ```
 
 2. Выполните сборку проекта
+
 2.a. Если вы пользуетесь catkin_make, то перейдите в корневую папку рабочего окружения и выполните команду сборки
 ```bash
 cd ~/catkin_ws # путь к вашему рабочему окружению
