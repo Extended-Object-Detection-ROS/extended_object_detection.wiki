@@ -11,10 +11,10 @@ pkg-config --modversion opencv
 ```
 | Версия OpenCV | Дистрибутив ROS | Неподдерживаемые модули EOD |
 | ------ | ------ | ------ |
-| 4.4.0 | - | Feature |
+| 4.4.0 | - | [Feature](FeatureAttribute) |
 | 4.2.0 | Noetic | - |
-| 3.2.0 | Melodic | Tracking, Dnn |
-| 2.4.9 | Kinetic | Tracking, Dnn |
+| 3.2.0 | Melodic | [Tracking](Tracking), [Dnn](DnnAttribute) |
+| 2.4.9 | Kinetic | [Tracking](Tracking), [Dnn](DnnAttribute) |
 
 ## Установка
 
