@@ -4,3 +4,10 @@
 Если вы все таки решили пойти путем полной перестановки OpenCV.
 
 TODO
+
+WIP
+Для Jetson Xavier
+
+Установить OpenCV 4.2.0 используя этот скрипт https://github.com/Extended-Object-Detection-ROS/nano_build_opencv
+Создать симлинк /usr/include/opencv --> /usr/include/opencv4
+Скачать и собрать правленный под cv4 cv_bridge https://github.com/Extended-Object-Detection-ROS/cv_bridge_fixed_for_jetson 
