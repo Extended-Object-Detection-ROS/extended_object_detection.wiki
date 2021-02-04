@@ -9,7 +9,7 @@
     * [Кластеризация](AttributeClusterization)
     * [Фильтрация](AttributeFilters)
     * [Трекинг](tracking)
-    * __Атрибуты__
+    * __Признаки__
     * [HSVcolor](HSVcolor)
     * [HistColor](HistColor)
     * [HaarCascade](HaarCascade)
@@ -43,7 +43,7 @@
     * [SpaceUp](SpaceUpRelation)
     * [SpaceDown](SpaceDownRelation)
     * [SpaceLeft](SpaceLeftRelation)
-    * [SPaceRight](SpaceRightRelation)
+    * [SpaceRight](SpaceRightRelation)
 * Установка
   * [Установка пакета](eod_install)
   * [Zbar](zbar_install)
