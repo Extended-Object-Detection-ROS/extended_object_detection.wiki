@@ -32,6 +32,18 @@
     * [Dist](DistAttribute)
     * [FaceDlib](FaceDlibAttribute)
   * [Сложные объекты](complexobject_detection)
+    * __Отношения__
+    * [ImageRange](ImageRangeRelation)
+    * [3DRange](3DRangeRelation)
+    * [LogicAnd](LogicAndRelation)
+    * [LogicOr](LogicOrRelation)
+    * [LogicNot](LogicNotRelation)
+    * [SpaceIn](SpaceInRelation)
+    * [SpaceOut](SpaceOutRelation)
+    * [SpaceUp](SpaceUpRelation)
+    * [SpaceDown](SpaceDownRelation)
+    * [SpaceLeft](SpaceLeftRelation)
+    * [SPaceRight](SpaceRightRelation)
 * Установка
   * [Установка пакета](eod_install)
   * [Zbar](zbar_install)
