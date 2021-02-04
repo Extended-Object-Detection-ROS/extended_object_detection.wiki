@@ -6,7 +6,9 @@
 * Взаимодействие посредством конфигурационного файла
   * [Общая структура конфигурационного файла](common_objectbase)
   * [Простые объекты](simpleobject_detection)
-    * Фильтрация
+    * [Кластеризация](AttributeClusterization)
+    * [Фильтрация](AttributeFilters)
+    * [Трекинг](tracking)
   * [Сложные объекты](complexobject_detection)
 * Установка
   * [Установка пакета](eod_install)
