@@ -9,7 +9,7 @@
     * [Кластеризация](AttributeClusterization)
     * [Фильтрация](AttributeFilters)
     * [Трекинг](tracking)
-***
+    * __Атрибуты__
     * [HSVcolor](HSVcolor)
     * [HistColor](HistColor)
     * [HaarCascade](HaarCascade)
