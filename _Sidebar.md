@@ -9,6 +9,10 @@
     * [Кластеризация](AttributeClusterization)
     * [Фильтрация](AttributeFilters)
     * [Трекинг](tracking)
+***
+    * [HSVcolor](HSVcolor)
+    * [HistColor](HistColor)
+    * [HaarCascade](HaarCascade)
   * [Сложные объекты](complexobject_detection)
 * Установка
   * [Установка пакета](eod_install)
