@@ -1,6 +1,13 @@
 # Содержание
 * ROS-интерфейс
   * [Узлы](ros_nodes)
+    * [extended_object_detection_node](extended_object_detection_node)
+    * [hsv_color_params_collector](hsv_color_params_collector)
+    * [hist_color_params_collector_point](hist_color_params_collector_point)
+    * [hist_color_params_collector_contour](hist_color_params_collector_contour)
+    * [hough_circle_params_collector](hough_circle_params_collector)
+    * [blob_params_collector](blob_params_collector)
+    * 
   * [Сообщения](ros_msg)
   * [Сервисы](ros_srv)
 * Взаимодействие посредством конфигурационного файла
