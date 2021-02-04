@@ -7,7 +7,7 @@
     * [hist_color_params_collector_contour](hist_color_params_collector_contour)
     * [hough_circle_params_collector](hough_circle_params_collector)
     * [blob_params_collector](blob_params_collector)
-    * 
+    * [face_dlib_descriptors_extractor](face_dlib_descriptors_extractor)
   * [Сообщения](ros_msg)
   * [Сервисы](ros_srv)
 * Взаимодействие посредством конфигурационного файла
