@@ -25,6 +25,10 @@ __2.5. [blob_params_collector](blob_params_collector)__
 
 Позволяет определить параметры признака [детектора пятен](BlobAttribute).
 
+__2.6. [face_dlib_descriptors_extractor](face_dlib_descriptors_extractor)__
+
+Позволяет сохранить параметры лиц в файл для использования признаком [FaceDlib](FaceDLibAttribute).
+
 ## 3. Вспомогательные узлы
 
 __3.1. offline_video__
