@@ -2,9 +2,9 @@
 Для размещения видео по данному пакету был создан канал на [youtube](https://youtube.com/channel/UCrZtFXAhxJIyk-T3d9-GLhw).
 
 Видео разибты по плейлистам
-- Презентации
-- Демонстрации
-- Руководства
+- [Презентации](https://youtube.com/playlist?list=PL-JPzbaas9ZUdLC-rXjLfIOyA42lEkgTo)
+- [Демонстрации](https://youtube.com/playlist?list=PL-JPzbaas9ZXTsyzFnEXPu26nmENhkmY_)
+- [Руководства](https://youtube.com/playlist?list=PL-JPzbaas9ZVh7SWiXGzTHBkF37jikexs)
 
 # 1. Презентации
 Видео общего характера, рассказывающие о пакете в целом.
