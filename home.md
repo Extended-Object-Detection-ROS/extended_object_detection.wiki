@@ -1,6 +1,6 @@
 # Extended Object Detection
 
-[English Version](https://github.com/Extended-Object-Detection-ROS/wiki_english/wiki)
+[>>> English Version](https://github.com/Extended-Object-Detection-ROS/wiki_english/wiki)
 
 ![cv_to_ros](images/Cv_to_ROS.png)
 Данный пакет является решением в области компьютерного зрения, который содержит набор различных методов детектирования объектов, объединенных одним интерфейсом. Для использования пакета не требуется погружение в API, все настройки детектирования доступны через единый конфигурационный файл. 
