@@ -64,7 +64,7 @@ string type_name                            # имя объекта, согла�
 float64 score                               #  коэффициент уверенности
 extended_object_detection/ExtractedInfo[] extracted_info # информация, хранимая объектом
 
-geometry_msgs/Transform transform           # положение объекта на изображении и в трехмерных координатах
+geometry_msgs/Transform transform           # положение объекта в трехмерных координатах
 extended_object_detection/Rect rect         # положение обрамляющего прямоугольника на изображении и в трехмерных координатах
 extended_object_detection/Contour contour   # информация о контуре
 
