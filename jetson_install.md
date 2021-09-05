@@ -28,5 +28,5 @@ cd catkin_ws/src
 git clone https://github.com/Extended-Object-Detection-ROS/cv_bridge_fixed_for_jetson 
 catkin_build
 ```
-3. Выполнить классическую установку пакета https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/eod_install
+4. Выполнить классическую установку пакета https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/eod_install
 
