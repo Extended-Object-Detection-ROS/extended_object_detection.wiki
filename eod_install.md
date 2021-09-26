@@ -14,7 +14,7 @@ _Однако стоит отметить, что команды, приведе
 | ------ | ------ | ------ |
 | 4.4.0 | - | [Feature](FeatureDetector) |
 | 4.2.0 | Noetic | - |
-| 4.1.1 | - | failed launch |
+| 4.1.1 | - | failed compile |
 | 3.3.1 | Kinetic | [Tracking](Tracking), [Dnn](DnnAttribute) |
 | 3.2.0 | Melodic | [Tracking](Tracking), [Dnn](DnnAttribute) |
 
