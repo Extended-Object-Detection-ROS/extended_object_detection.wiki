@@ -41,7 +41,7 @@
 
 3.6. [Dlib](dlib_install) (опционально)
 
-3.7. [igraph](igraph_install)(опционально)
+3.7. [igraph](igraph_install) (опционально)
 
 3.8. [Установка на Jetson](jetson_install)
 
