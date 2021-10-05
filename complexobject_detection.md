@@ -72,42 +72,60 @@ __!!! Для использования этой части пакета, нео
 
 <AttributeLib>
     
-    <Attribute Name="HaarFace" Type="HaarCascade" Cascade="cascades/mallick_haarcascade_frontalface_default.xml"/>
+    <Attribute Name="KeyboardDnn" Type="Dnn" Weight="4" framework="tensorflow" weights="ssd_mobilenet_v1_coco_2017_11_17/frozen_inference_graph.pb" config="ssd_mobilenet_v1_coco_2017_11_17/config.pbtxt" labels="ssd_mobilenet_v1_coco_2017_11_17/mscoco_label_map.pbtxt" inputWidth="300" inputHeight="300" Probability="0.75" obj_id="76"/>            
     
-    <Attribute Name="CnnPerson" Type="Dnn" framework="tensorflow" weights="ssd_mobilenet_v1_coco_2017_11_17/frozen_inference_graph.pb" config="ssd_mobilenet_v1_coco_2017_11_17/config.pbtxt" labels="ssd_mobilenet_v1_coco_2017_11_17/mscoco_label_map.pbtxt" inputWidth="300" inputHeight="300" Probability="0.5" obj_id="1"/> 
+    <Attribute Name="ScreenDnn" Type="Dnn" Weight="4" framework="tensorflow" weights="ssd_mobilenet_v1_coco_2017_11_17/frozen_inference_graph.pb" config="ssd_mobilenet_v1_coco_2017_11_17/config.pbtxt" labels="ssd_mobilenet_v1_coco_2017_11_17/mscoco_label_map.pbtxt" inputWidth="300" inputHeight="300" Probability="0.75" obj_id="72"/>   
     
+    <Attribute Name="MouseDnn" Type="Dnn" Weight="4" framework="tensorflow" weights="ssd_mobilenet_v1_coco_2017_11_17/frozen_inference_graph.pb" config="ssd_mobilenet_v1_coco_2017_11_17/config.pbtxt" labels="ssd_mobilenet_v1_coco_2017_11_17/mscoco_label_map.pbtxt" inputWidth="300" inputHeight="300" Probability="0.5" obj_id="74"/>    
+    
+    <Attribute Name="MouseBlob" Type="Blob" Weight="1" minThreshold="10" maxThreshold="297" blobColor="0" minArea="554" minCircularity="0.10" minConvexity="0.87" minInertiaRatio="0.01"/>
+    
+    <Attribute Name="MouseBlack" Type="HistColor" Histogram="histograms/Black.yaml" Probability="0.75" Contour="FALSE"/>    
+        
 </AttributeLib>
 
-<SimpleObjectBase> 
+<SimpleObjectBase>
     
-    <SimpleObject Name="Face" ID="10">              
-        <Attribute Type="Detect">HaarFace</Attribute>            
+    <SimpleObject Name="Keyboard" ID="1">
+        <Attribute Type="Detect">KeyboardDnn</Attribute>
     </SimpleObject>
     
-    <SimpleObject Name="CnnPerson" ID="67">              
-        <Attribute Type="Detect">CnnPerson</Attribute>        
-    </SimpleObject>    
+    <SimpleObject Name="Mouse" ID="2" Mode="Soft" Probability="0.5">
+        <Tracker IOU="0.3" decay="0.01" soft_prob="0.2">NONE</Tracker>
+        <Attribute Type="Detect">MouseBlack</Attribute>
+        <Attribute Type="Detect">MouseDnn</Attribute>
+        
+    </SimpleObject>
+    
+    <SimpleObject Name="Screen" ID="3">
+        <Attribute Type="Detect">ScreenDnn</Attribute>
+    </SimpleObject>
     
 </SimpleObjectBase>
 
-
 <RelationLib>    
     
-    <RelationShip Type="SpaceIn" Name="in"/>
+    <RelationShip Type="SpaceLeft" Name="left"/>
+    <RelationShip Type="SpaceUp" Name="up"/>
+    <RelationShip Type="SpaceOut" Name="out"/>
+    
+    <RelationShip Type="LogicAnd" Name="out-left" A="out" B="left"/>
     
 </RelationLib>
 
-
 <ComplexObjectBase>
     
-    <ComplexObject ID="10" Name="FacedPerson">
-        <SimpleObject Class="CnnPerson" InnerName="Person"/>
-        <SimpleObject Class="Face" InnerName="Face"/>
+    <ComplexObject ID="1" Name="PC" Mode="Hard" Probability="0.2">
+        <SimpleObject Class="Screen" InnerName="Screen" Weight="2"/>
+        <SimpleObject Class="Mouse" InnerName="Mouse"/>
+        <SimpleObject Class="Keyboard" InnerName="Keyboard"/>        
         
-        <Relation Obj1="Face" Obj2="Person" Relationship="in"/>                
+        <Relation Obj1="Keyboard" Obj2="Mouse" Relationship="out-left"/>        
+        <Relation Obj1="Screen" Obj2="Keyboard" Relationship="up"/>
+        <Relation Obj1="Screen" Obj2="Mouse" Relationship="up"/>
+        
     </ComplexObject>
     
 </ComplexObjectBase>
-
 ```
-![SpaceIn example](images/ExamplesRelations/SpaceIn.png "SpaceIn relation")
+![COmplex PC example](images/Cmplex/ComplexPC.png "Complex PC")
