@@ -55,7 +55,8 @@
   * [Установка пакета](eod_install)
   * [Zbar](zbar_install)
   * [OpenCV contrib for Noetic](opencv_contrib_noetic_install)
-  * [Dlib](dlib_install)
+  * [Dlib](dlib_install)  
+  * [igraph](igraph_install   )
 * Руководства
   * [Тестовый запуск](test_launch)
   * [Тестовый запуск на bag-файлах](test_bag_launch)
