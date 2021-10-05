@@ -128,4 +128,4 @@ __!!! Для использования этой части пакета, нео
     
 </ComplexObjectBase>
 ```
-![COmplex PC example](images/Cmplex/ComplexPC.png "Complex PC")
+![Complex PC example](images/Complex/ComplexPC.png "Complex PC")
