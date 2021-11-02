@@ -28,7 +28,6 @@
 * __forceCuda_ (int, default: 0) Для некоторых копмпьютеров (например линейки Jetson) требуется выставить 1 для включения ускорения сети с помощью CUDA и cuDNN.
 * __inputWidth__ (int, default: 300) Ширина входного изображения на сеть. TODO: extract automatically from config
 * __inputHeight__ (int, default: 300) Высота входного изображения на сеть. TODO: extract automatically from config
-* __obj_id__ (int, default: -1) Идентификатор объекта для распознавания, если -1 то возвращаются все объекты сети.
 
 ### 2.3. Пример
 ```xml
@@ -36,7 +35,7 @@
 
 <AttributeLib>
 
-    <Attribute Name="COCO_Dnn" Type="Dnn" framework="tensorflow" weights="ssd_mobilenet_v1_coco_2017_11_17/frozen_inference_graph.pb" config="ssd_mobilenet_v1_coco_2017_11_17/config.pbtxt" labels="ssd_mobilenet_v1_coco_2017_11_17/mscoco_label_map.pbtxt" inputWidth="300" inputHeight="300" Probability="0.75" obj_id="-1"/>
+    <Attribute Name="COCO_Dnn" Type="Dnn" framework="tensorflow" weights="ssd_mobilenet_v1_coco_2017_11_17/frozen_inference_graph.pb" config="ssd_mobilenet_v1_coco_2017_11_17/config.pbtxt" labels="ssd_mobilenet_v1_coco_2017_11_17/mscoco_label_map.pbtxt" inputWidth="300" inputHeight="300" Probability="0.75"/>
 
 </AttributeLib>
 
@@ -49,7 +48,7 @@
 </SimpleObjectBase>
 ```
 ![dnn example](images/ExamplesAttributes/Dnn.png "dnn example")
-Как можно видеть в примере, за названием признака указывается в фигурных и круглых скобках id и имя образа в сети. Файлы для данного примера приложены к пакету.
+<s>Как можно видеть в примере, за названием признака указывается в фигурных и круглых скобках id и имя образа в сети. Файлы для данного примера приложены к пакету.</s>
 
 ### 3. Поддерживаемые фреймворки
 | Framework  | Weight File  | Config File  | Label File |
