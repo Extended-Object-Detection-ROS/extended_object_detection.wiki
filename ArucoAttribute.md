@@ -1,5 +1,5 @@
 # ArUco 
-Признак, распознающий Аруко маркеры. Теория доступна [тут](https://docs.opencv.org/trunk/d5/dae/tutorial_aruco_detection.html). 
+Признак, распознающий ArUco маркеры. Теория доступна [тут](https://docs.opencv.org/trunk/d5/dae/tutorial_aruco_detection.html). 
 
 | Режимы | Оценка точности | 3D-перенос | 3D-поворот | Определение контура | Извлекаемая информация |
 | ------ | ------ | ------ | ------ | ------ | ------ |
@@ -22,32 +22,36 @@
 *  __Contour__ (bool, default: true) Возвращает контур признака если true.
 ### 2.2. Особые параметры
 *  __Dict__ (int, default: 0) Значение от 0 до 20, соответствующее [словарю](https://docs.opencv.org/trunk/d9/d6a/group__aruco.html#gac84398a9ed9dd01306592dd616c2c975). См. таблицу [ниже](ArucoAttribute#24-table-of-supported-dictionaries). Если данный параметр выходит за границы [0;20] то считается равным 0 (DICT_4X4_50).
-*  __IDmarker__ (int,, default: -1) Идентификатор маркера, для распознавания. Если установлен в -1, то будут распознаваться все маркеры словаря. 
 *  __Length__ (double, default: 0) Реальная длина стороны маркера в метрах. Если значение больше нуля, то производится 3D-локализация маркеров.
 ### 2.3. Пример
 Ниже показан пример с указанием конкретного маркера и любого из словаря.
+
 ```xml
 <AttributeLib>
     
-    <Attribute Name="Aruco4-13" Type="Aruco" Dict="0" IDmarker="13" Lenght="0.082"/>
+    <Attribute Name="Aruco4" Type="Aruco" Dict="0" Lenght="0.082"/>
   
-    <Attribute Name="Aruco6" Type="Aruco" Dict="8" IDmarker="-1" Lenght="0.125"/>
+    <Attribute Name="Aruco6" Type="Aruco" Dict="8" Lenght="0.125"/>
+
+    <Attribute Name="ID13" Type="ExtractedInfoID" field="Aruco4:marker_id" allowed="13"/>
 
 </AttributeLib>
 
 <SimpleObjectBase>    
     
-    <SimpleObject Name="Aruco4-13" ID="40">              
-        <Attribute Type="Detect">Aruco4-13</Attribute>            
-    </SimpleObject>  
-    
     <SimpleObject Name="Aruco6" ID="41">              
         <Attribute Type="Detect">Aruco6</Attribute>            
     </SimpleObject>  
-        
+   
+    <SimpleObject Name="Aruco4-13" ID="40">              
+        <Attribute Type="Detect">Aruco4-13</Attribute>   
+        <Attribute Type="Check">ID13</Atribute>        
+    </SimpleObject>         
+
 </SimpleObjectBase>
 ```
 ![aruco example](images/ExamplesAttributes/Aruco.png "aruco example")
+(Изображение было получено с предыдущей версии системы)
 Как видно на изображении выше, только маркер с id 13 распознался из словаря 4x4. 
 При известных реальных размерах маркера, система способна определить расстояния до объекта и его поворот.
 
