@@ -16,7 +16,7 @@
 *  __Name__ (string, must be set) уникальное имя признака
 *  __Type__ (string, must be "Pose") тип признака
 *  __Weight__ (double, default: 1) вес признака
-*  __Probability__ (double, default: 0.75) допустимая точность детектирования, используется в режиме Check.
+*  __Probability__ (double, default: 0.75) допустимая точность детектирования, не используется.
 *  __Contour__ (bool, default: true) Не используется для данного признака
 ### 2.2. Особые параметры
 *  __x_min__ (double, default: 0) нижний порог положения по оси OX [0-1].
