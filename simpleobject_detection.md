@@ -71,6 +71,7 @@ _На изображении сверху приведен пример проц
 | Dist | Проверка расстояния до объекта | C | - | ❌ | ❌ | [link](DistAttribute) |
 | FaceDlib | Распознавание и идентификция лиц | DE | - | ❌ | ❌ | [link](FaceDlibAttribute) |
 | ExractedInfoId | Проверка идентификаторов в извлеченной информации | C | - | ❌ | ❌ | [link](ExractedInfoId ) |
+| ExractedInfoString| Проверка строк в извлеченной информации | C | - | ❌ | ❌ | [link](ExractedInfoString) |
 
 \* \- D - режимы распознавания (Detect), С - режим проверки (Check), E - режим извлечения информации (Extract).
 
