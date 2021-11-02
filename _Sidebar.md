@@ -38,7 +38,8 @@
     * [RoughDist](RoughDistAttribute)
     * [Dist](DistAttribute)
     * [FaceDlib](FaceDlibAttribute)  
-    * [ExractedInfoId](ExractedInfoId)
+    * [ExractedInfoId](ExractedInfoId)  
+    * [ExractedInfoString](ExractedInfoString)
   * [Сложные объекты](complexobject_detection)
     * __Отношения__
     * [ImageRange](ImageRangeRelation)
