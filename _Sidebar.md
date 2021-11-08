@@ -52,7 +52,8 @@
     * [SpaceUp](SpaceUpRelation)
     * [SpaceDown](SpaceDownRelation)
     * [SpaceLeft](SpaceLeftRelation)
-    * [SpaceRight](SpaceRightRelation)
+    * [SpaceRight](SpaceRightRelation)  
+    * [SizeSame](SizeSameRelation)  
 * Установка
   * [Установка пакета](eod_install)
   * [Zbar](zbar_install)
