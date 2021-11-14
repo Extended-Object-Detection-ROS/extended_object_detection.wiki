@@ -4,7 +4,7 @@
 ## 1. Установить в систему igraph
 ```bash
 mkdir tmp
-cd /tmp
+cd tmp
 curl -O https://igraph.org/nightly/get/c/igraph-0.7.1.tar.gz
 tar -xzf igraph-0.7.1.tar.gz
 rm igraph-0.7.1.tar.gz
