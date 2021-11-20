@@ -59,4 +59,7 @@ TODO расписать подробнее с примером
 
 ### 2.4. Видео-примеры
 
+
 [![OpenCV tracking algorithms comparison in motion](images/Tracking/VideoPreview.png)](https://youtu.be/1ddIfFUoSWo)
+
+[![Soft Tracking Example](images/Tracking/SoftTrackingPreview.png)](https://www.youtube.com/watch?v=l_mMM5BcuZQ)

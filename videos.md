@@ -33,6 +33,12 @@
 
 [![OpenCV tracking algorithms comparison in motion](images/Tracking/VideoPreview.png)](https://youtu.be/1ddIfFUoSWo)
 
+## 2.2. Пример Мягкого трекинга
+Демонстрация работы мягкого трекинга на примере комбинации CNN детектора и цветовой фильтрации.
+ - __Язык:__ нет
+ - __Субтитры:__ нет
+[![Soft Tracking Example](images/Tracking/SoftTrackingPreview.png)](https://www.youtube.com/watch?v=l_mMM5BcuZQ)
+
 # 3. Руководства по использованию
 Видео, рассказывающие как пользоваться пакетом.
 
