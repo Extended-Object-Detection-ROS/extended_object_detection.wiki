@@ -29,9 +29,10 @@ cd ~/catkin_ws/src # путь к вашему рабочему окружени�
 git clone --recurse-submodules https://github.com/Extended-Object-Detection-ROS/extended_object_detection.git -b r1.1.0
 ```
 2. Выполните установку дополнительных модулей (опционально)
- - OpenCV contrib 
- - ZBar
- - Dlib
+ - [OpenCV contrib](opencv_contrib_noetic_install) 
+ - [ZBar](zbar_install)
+ - [Dlib](dlib_install)
+ - [igraph](igraph_install)
 
 3. Выполните сборку проекта
 
