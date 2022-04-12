@@ -54,6 +54,7 @@
     * [SpaceLeft](SpaceLeftRelation)
     * [SpaceRight](SpaceRightRelation)  
     * [SizeSame](SizeSameRelation)  
+    * [SameExtractedInfo](SameExtractedInfo)
 * Установка
   * [Установка пакета](eod_install)
   * [Zbar](zbar_install)
