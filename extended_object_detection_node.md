@@ -10,24 +10,24 @@
 ### 1.2. Публикации (топики)
  - _~simple_objects_ ([object_and_scene_detection/SimpleObjectArray](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_msg#7-simpleobjectarray)) Информация о распознанных простых объектах.
  - _~complex_objects_ ([object_and_scene_detection/ComplexObjectArray](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_msg#8-complexobjectarray)) Информация о распознанных сложных объектах.
- - _~detected_image_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Изображение с результатами распознавания. Публикуется только если параметр _publishImage_ выставлен в true.
- - _~simple_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных простых объектов для визуализации в rviz. Публикуются только если параметр _publishMarkers_ выставлен в true.
- - _~complex_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных сложных объектов для визуализации в rviz. Публикуются только если параметр _publishMarkers_ выставлен в true.
+ - _~detected_image_ ([sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html)) Изображение с результатами распознавания. Публикуется только если параметр _publish_image_output_ выставлен в true.
+ - _~simple_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных простых объектов для визуализации в rviz. Публикуются только если параметр _publish_markers_ выставлен в true.
+ - _~complex_objects_markers_ ([visualization_msgs/MarkerArray](http://docs.ros.org/melodic/api/visualization_msgs/html/msg/MarkerArray.html)) Маркеры распознанных сложных объектов для визуализации в rviz. Публикуются только если параметр _publish_markers_ выставлен в true.
 ### 1.3. Сервисы
  - _~set_simple_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять простые объекты из списка распознаваемых. 
  - _~set_complex_objects_ ([extended_object_detection/SetSimpleObjects](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/wiki/ros_srv#1-setsimpleobjects)) Позволяет по ходу работы узла убирать\добавлять сложные объекты из списка распознаваемых. 
 ### 1.4. Параметры
- - _~objectBasePath_ (string, default: none) **Обязан быть указан**. Путь к XML-файлу базы объектов (конфигурационный файл).
- - _~screenOutput_ (bool, default: true) Если выставлен в true, то изображение с результатами распознавания будет демонстрироваться в отдельном окне.
- - _~publishImage_ (bool, default: true) Если выставлен в true, то изображение с результами распознавания будет публиковаться в топик _~detected_image_.
- - _~videoProcessUpdateRate_ (double, default: 10) Желаемая скорость обработки поступающих изображений в герцах.
- - _~subscribeDepth_ (bool, default: false) Если выставлен в true, то узел осуществит подписку на топики камеры глубины, изображения с которых можно передавать в признаки.
- - _~publishMarkers_ (bool, default: false) Если выставлен а true, то узел будет публиковать MarkerArray для визуализации в rviz.
- - _~visualizationTypes_ (list of strings, default: ["arrows", "rects", "axis", "main_text", "extracted_info", "contour"]) Типы маркеров, для добавления в топик _~simple_objects_markers_. Подробнее о типах читайте ниже.
- - _~maxContourPoints_ (int, defualt: 10) Если не равен -1, то контуры, с количеством точек,  первышающим данный параметр не будут добавляться в сообщения, публикуемые узлом.
- - _~selectedOnStartSimple_ (list of ints, default: empty) Если пуст, то все простые объекты, указанные в базе, будут распознаваться. Если первый элемент -1, то ни один не будет распознаваться, иначе только простые объекты с указанными идентификаторами будут распознаваться. 
- - _~selectedOnStartComplex_ (list of ints, default: empty) Если пуст, то все сложные объекты, указанные в базе, будут распознаваться. Если первый элемент -1, то ни один не будет распознаваться, иначе только сложные объекты с указанными идентификаторами будут распознаваться. 
- - _~rotate_image_180_ (bool, default: false) Если true, то переворачивает входное изображение на 180 градусов.
+ - _~object_base_ (string, default: none) **Обязан быть указан**. Путь к XML-файлу базы объектов (конфигурационный файл).
+ - _~publish_image_output_ (bool, default: false) Если выставлен в true, то изображение с результами распознавания будет публиковаться в топик _~detected_image_.
+ - _~rate_limit_sec_ (double, default: 0.1) Ограничение частоты распознавания. Если между предыдущим распознаванием и новопришедшим кадром прошло менее _rate_limit_sec_ то кадр будет пропущен
+ - _~_allowed_lag_sec_ (double, default: 0.0) Если разница между временной меткой новопришедшего кадра и текущего времени превышает это значение, то кадр отбрасывается, при ==0 сохраняются все кадры.
+ - _~use_actual_time_ (bool, default: false) Если true то временная метка всем результатм распознавания будет выставлена в текущее время, если false то время кадра, на котором проводилось распознавание. 
+ - _~subscribe_depth_ (bool, default: false) Если выставлен в true, то узел осуществит подписку на топики камеры глубины, изображения с которых можно передавать в признаки.
+ - _~publish_markers_ (bool, default: false) Если выставлен а true, то узел будет публиковать MarkerArray для визуализации в rviz.
+ - _~selected_on_start_simple_objects_ (list of ints, default: empty) Если пуст, то все простые объекты, указанные в базе, будут распознаваться. Если первый элемент -1, то ни один не будет распознаваться, иначе только простые объекты с указанными идентификаторами будут распознаваться. 
+ - _~selected_on_start_complex_objects_ (list of ints, default: empty) Если пуст, то все сложные объекты, указанные в базе, будут распознаваться. Если первый элемент -1, то ни один не будет распознаваться, иначе только сложные объекты с указанными идентификаторами будут распознаваться. 
+ - _~broadcast_tf_ (bool, default: false) Если true то публикует tf фреймы формата <Имя_объекта>_<номер_в_списке>.
+ 
 
 ## 2. Визуализация
 ### 2.1. Изображение
@@ -63,22 +63,13 @@
   - Его обрамляющий прямоугольник
   - Внутреннее имя простого объекта в сложном (см. раздел [сложные объекты](complexobject_detection)) и собственное имя простого объекта
 
-Все элементы при этом имеют цвет циан (cyan). Все элементы сложных объектов рисуются поверх простых.
+Все элементы при этом отрисовываются голубым (cyan). Все элементы сложных объектов рисуются поверх простых.
 
 ### 2.2. Маркеры rviz
-Типы маркеров для отрисовки можно настроить параметром _visualization_types_.
- - _arrows_ - отрисовывает перенос в виде стрелки из фрейма камеры в центр обрамляющего прямоугольника объекта.
- - _rects_ - отрисовывает обрамляющий прямоугольник в трехмерных координатах.
- - _axis_ - в центре обрамляющего прямоугольника отрисовывает оси, указывающие поворот объекта.
- - _main_text_ - помещает основую информацию об объекте над обрамляющим прямоугольником. Содержит идентификатор, имя и коэффициент уверенности.
- - _extracted_info_ - Между основным текстом и обрамляющим прямоугольником помещает дополнительную информацию, например идентификаторы ArUco маркеров, лейблы нейронных сетей, информацию из QR кодов.
- - _contour_ - Рисует контур объекта, если таковой имеется и не превышает по количеству точек _maxContourPoints_.
 
 ![rviz markers with point cloud](images/MainNode/ExampleRviz1.png)
 ![rviz markers with point cloud](images/MainNode/ExampleRviz2.png)
 
-Простые объекты также отрисовываются зеленым цветом, когда работает трекер то цвет меняется на желтый и красный соотвественно. Сложные объекты также рисуются цианом (cyan).
+Простые объекты также отрисовываются зеленым цветом, когда работает трекер то цвет меняется на желтый и красный соотвественно. Сложные объекты также рисуются голубым (cyan).
 
 ![rviz markers with point cloud](images/MainNode/ExampleRviz3.png)
-
-При этом, для сложных объектов общая рамка рисуется более толстой линией. Для простых объектов, которые являются частью сложного, справедливы все настройки _visualization_types_. Для самого сложного объекта имеют смысл только _main_text_ и _rects_.
