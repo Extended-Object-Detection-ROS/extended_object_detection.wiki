@@ -56,15 +56,15 @@ uint8 status        # статус, описанный выше
 ```
 
 Данное сообщение описывает трек, когда [трекинг](tracking) подключен к объекту.
-## 6. SimpleObject
-__File:__ msg/SimpleObject.msg
+## 6. BaseObject
+__File:__ msg/BaseObject.msg
 
 **Описание сообщения** 
 ```bash
 int32 type_id                               # идентификатор объекта, согласно базе объектов
 string type_name                            # имя объекта, согласно базе объектов
 float64 score                               #  коэффициент уверенности
-extended_object_detection/ExtractedInfo[] extracted_info # информация, хранимая объектом
+extended_object_detection/ExtractedInfo extracted_info # информация, хранимая объектом
 
 geometry_msgs/Transform transform           # положение объекта в трехмерных координатах
 extended_object_detection/Rect rect         # положение обрамляющего прямоугольника на изображении и в трехмерных координатах
@@ -73,7 +73,7 @@ extended_object_detection/Contour contour   # информация о конту
 # tracking
 extended_object_detection/Track track       # информация о треке
 ```
-Это сообщение содержит информацию о простом объекте.
+Это сообщение содержит общую информацию об объекте.
 **Обратите внимание** что во всех векторах переноса (translates), z==1 означает, что точное расстояние до объекта не известно.
 
 ## 7. SimpleObjectArray
@@ -82,7 +82,7 @@ __File:__ msg/SimpleObjectArray.msg
 **Описание сообщения** 
 ```bash
 std_msgs/Header header
-extended_object_detection/SimpleObject[] objects
+extended_object_detection/BaseObject[] objects
 ```
 Информация о наборе простых объектов.
 
@@ -91,13 +91,8 @@ __File:__ msg/ComplexObject
 
 **Описание сообщения** 
 ```bash
-int32 type_id                                       # идентификатор сложного объекта, согласно базе
-string type_name                                    # имя сложного объекта, согласно базе
-
-float64 score                                       # коэффициент уверенности
-extended_object_detection/Rect rect                 # положение объекта на изображении и в трехмерном пространстве
-geometry_msgs/Transform transform                   # преобразование в центр объекта, у переноса z==1 означает, что расстояние не известно
-extended_object_detection/SimpleObject[] objects    # набор компонент простых объектов
+extended_object_detection/BaseObject complex_object    # агрегированнный сложный объект
+extended_object_detection/BaseObject[] simple_objects    # набор компонент простых объектов, имя простого объекта берется из описания сложного
 ```
 
 Сообщение, описывающее сложный объект.
@@ -107,6 +102,6 @@ __File:__ msg/ComplexObjectArray.msg
 **Описание сообщения** 
 ```bash
 std_msgs/Header header
-extended_object_detection/ComplexObject[] complex_objects
+extended_object_detection/ComplexObject[] objects
 ```
 
