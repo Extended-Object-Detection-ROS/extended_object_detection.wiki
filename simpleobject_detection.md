@@ -72,6 +72,7 @@ _На изображении сверху приведен пример проц
 | FaceDlib | Распознавание и идентификция лиц | DE | - | ❌ | ❌ | [link](FaceDlibAttribute) |
 | ExractedInfoId | Проверка идентификаторов в извлеченной информации | C | - | ❌ | ❌ | [link](ExractedInfoId ) |
 | ExractedInfoString| Проверка строк в извлеченной информации | C | - | ❌ | ❌ | [link](ExractedInfoString) |
+| UnitTranslation| Определение единичного смещения | E | - | ✔ | ❌ | [link](UnitTranslationExtracter) |
 
 \* \- D - режимы распознавания (Detect), С - режим проверки (Check), E - режим извлечения информации (Extract).
 
