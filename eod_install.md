@@ -26,7 +26,7 @@ _Однако стоит отметить, что команды, приведе
 1. Клонируйте данный репозиторий в свое рабочее окружение
 ```bash
 cd ~/catkin_ws/src # путь к вашему рабочему окружению
-git clone --recurse-submodules https://github.com/Extended-Object-Detection-ROS/extended_object_detection.git -b r1.1.0
+git clone --recurse-submodules https://github.com/Extended-Object-Detection-ROS/extended_object_detection.git
 ```
 2. Выполните установку дополнительных модулей (опционально)
  - [OpenCV contrib](opencv_contrib_noetic_install) 
