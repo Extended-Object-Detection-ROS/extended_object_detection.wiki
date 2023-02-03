@@ -1,5 +1,7 @@
 # Extended Object Detection
 
+**Внимание** данная версия документации не поддерживается начиная с [b1481ea](https://github.com/Extended-Object-Detection-ROS/extended_object_detection/commit/b1481eafd19dfa9dc6889f019815c16aaf5d732b) коммита по причине трудоемкости поддержания актуальности документации сразу на двух языках. Пожалуйста пользуйтесь английской версией, как наиболее свежей.
+
 [>>> English Version](https://github.com/Extended-Object-Detection-ROS/wiki_english/wiki)
 
 ![cv_to_ros](images/Cv_to_ROS.png)
